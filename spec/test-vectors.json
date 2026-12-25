@@ -1,0 +1,84 @@
+{
+  "protocol_version": 1,
+  "uuids": {
+    "service": "7b9f4c10-6a8e-4e52-9b1c-8f2a4d6e0001",
+    "host_cert": "7b9f4c10-6a8e-4e52-9b1c-8f2a4d6e0002",
+    "challenge": "7b9f4c10-6a8e-4e52-9b1c-8f2a4d6e0003",
+    "checkin": "7b9f4c10-6a8e-4e52-9b1c-8f2a4d6e0004",
+    "receipt": "7b9f4c10-6a8e-4e52-9b1c-8f2a4d6e0005",
+    "admin": "7b9f4c10-6a8e-4e52-9b1c-8f2a4d6e0006"
+  },
+  "keys": {
+    "root_pubkey_hex": "04374fc5877c52df5c8b212f6201e4a001a0650d7e15752216ee050c31dd3f74a489ae712c1625c7d7b5285ba9faa1b196ba3b413d725d3e10bf970a0edf2e44a0",
+    "host_pubkey_hex": "04f44e805abdecb9d460d71778c44b9130f7e625bb1a34c47e672ec5310eb35a0d9b8789edf958cf869fc3a56b153d8b7474208b7b676d1177f240ac4b1c54e0c6",
+    "student1_pubkey_hex": "04c99fccde472e46cca01d0524d00573a60ce7903e3b91f4bc835e6b17e65dc591ce6a9fd7e84025741292fc18b2886ae652fde16ffff9ab5bc65f5e93553cff64",
+    "student2_pubkey_hex": "04e7dd023b65fd47f9d8f61cda36b5e06d57b1ce6cf9207de2cdf3c983bd124f7bade696cdea77adad69ad9fc98750ea12367d832fca2b85b6d5ac318e31517b6d"
+  },
+  "session": {
+    "session_id": 539365896,
+    "host_id": 101,
+    "course_id": 404,
+    "valid_from": 1796688000,
+    "valid_to": 1796774400
+  },
+  "student_tags": {
+    "student1_tag_hex": "ee66b67dd2ac0c0f",
+    "student2_tag_hex": "f050bde34e72594d"
+  },
+  "host_cert": {
+    "wire_hex": "040100000065000001946b1748806b189a0004f44e805abdecb9d460d71778c44b9130f7e625bb1a34c47e672ec5310eb35a0d9b8789edf958cf869fc3a56b153d8b7474208b7b676d1177f240ac4b1c54e0c6473045022045ffa6b2bbc143b034695ecf2d4cb488a0407bda745570778d73dcfa6d6c60e7022100e8198661248d66d6c94a5f21485a34ff987bdb4af6b9ad2e93be502dfd9444b7",
+    "signed_body_len": 83
+  },
+  "handshakes": [
+    {
+      "student": "student1",
+      "host_nonce_hex": "00112233445566778899aabbccddeeff",
+      "host_time": 1796700000,
+      "ping_index": 0,
+      "device_counter": 1,
+      "rssi_median": -67,
+      "challenge_hex": "02012026120800112233445566778899aabbccddeeff6b1777600046304402206767752608d5f7906472c1d76023938daa5b2c8eb9393c9ac821a03301fedee602202e34be88bf120b3fc4865dbbb7c18d2558451e13832490c91e84c559ca21067b",
+      "checkin_hex": "01012026120800112233445566778899aabbccddeeffee66b67dd2ac0c0f00000001bd0047304502202b1758e0ede78370375adcf063e6f0a14913eb733e281c7edc787d7a9ce0794a0221009cb8848441cf341066f1e2677c0e0946fd3fba4ff5e6959a392c8d75bb8f55af",
+      "receipt_hex": "030020261208ee66b67dd2ac0c0f006b17776046304402205cd1a1e10281e3ea8ff3355c1c0dd8972a2fbc3d13ce40a2561c0742c84fe2d702207cb5dcea26f892fb7e395575c50827d04c102f454bfac0d4235433214e9944d7"
+    },
+    {
+      "student": "student2",
+      "host_nonce_hex": "ffeeddccbbaa99887766554433221100",
+      "host_time": 1796700004,
+      "ping_index": 0,
+      "device_counter": 7,
+      "rssi_median": -74,
+      "challenge_hex": "020120261208ffeeddccbbaa998877665544332211006b17776400483046022100e13346ee3137125cedba542b3c7921089f9d122fe1f3cf0af63eeb70477bb4d802210097e57f1ee0b88913d2af4088d6a6a52be03eedb562d4c1915e9fcd11ae0dc2c5",
+      "checkin_hex": "010120261208ffeeddccbbaa99887766554433221100f050bde34e72594d00000007b60046304402203d5902e3d526db526b25d11aef5fcdf874a44a99ab3d81c901d2f53e2284441d022031a0a91ceff1e480c96d032d5f19e8a9905463086502601a93368af5ce22c483",
+      "receipt_hex": "030020261208f050bde34e72594d006b1777644730450221009303a03c085fbb20c203976600fc28001c738559516b80a14456f119f899ddf7022070252e755c7f84a5d2da74d7bf7ae2df28c6467ef009855577e6d4eb43c6221a"
+    }
+  ],
+  "hash_chain": {
+    "genesis_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+    "records": [
+      {
+        "seq": 0,
+        "host_time": 1796700000,
+        "flags": 16,
+        "effective_rssi": -67,
+        "prev_hash_hex": "0000000000000000000000000000000000000000000000000000000000000000",
+        "record_hash_hex": "0f9fc2d18668b761ebcf08988284c300dec4f02d99ed059004ebfdc956b86188"
+      },
+      {
+        "seq": 1,
+        "host_time": 1796700004,
+        "flags": 16,
+        "effective_rssi": -74,
+        "prev_hash_hex": "0f9fc2d18668b761ebcf08988284c300dec4f02d99ed059004ebfdc956b86188",
+        "record_hash_hex": "3beb21e0d18e9af0325f6b564db6a7a54db50ee24e560365667da20a359d6fdc"
+      }
+    ],
+    "chain_head": {
+      "ping_index": 0,
+      "record_count": 2,
+      "head_hash_hex": "3beb21e0d18e9af0325f6b564db6a7a54db50ee24e560365667da20a359d6fdc",
+      "host_time": 1796700014,
+      "signature_hex": "3044022035e58d0b5228931ec169719ec3314247ae7c7dc9d66d03a64908f56ce8932aee02206a7ad42727e40d9802e234ae1728223102dff07b4d9404b95545d539f5fa3d6a"
+    }
+  }
+}

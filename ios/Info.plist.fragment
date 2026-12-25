@@ -1,0 +1,7 @@
+<!-- Merge into iOS app Info.plist -->
+<key>NSBluetoothAlwaysUsageDescription</key>
+<string>Proximity Attendance uses Bluetooth Low Energy only to complete a live cryptographic classroom check-in handshake. Your location is never collected or tracked.</string>
+<key>UIBackgroundModes</key>
+<array>
+    <string>bluetooth-central</string>
+</array>
